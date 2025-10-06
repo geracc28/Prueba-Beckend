@@ -1,8 +1,8 @@
 import express from 'express';
 import 'dotenv/config';
 import mongoose from 'mongoose';
+import app from './app';
 
-const app = express();
 const PORT = process.env.PORT || 3000;
 const MONGO_URI = process.env.MONGO_URI || '';
 

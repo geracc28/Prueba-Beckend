@@ -1,9 +1,8 @@
 {
   "name": "prueba-backend",
   "version": "1.0.0",
-  "main": "src/server.js",
+  "main": "dist/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "ts-node-dev --respawn --transpile-only src/server.ts"
   },
   "repository": {
@@ -19,6 +18,7 @@
   "homepage": "https://github.com/geracc28/Prueba-Beckend#readme",
   "description": "",
   "dependencies": {
+    "axios": "^1.12.2",
     "bcryptjs": "^3.0.2",
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
